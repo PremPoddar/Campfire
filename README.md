@@ -8,10 +8,10 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.1-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Ktor](https://img.shields.io/badge/Ktor-3-087CFA?logo=ktor&logoColor=white)](https://ktor.io)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
-[![Website](https://img.shields.io/badge/Website-prempoddar.github.io%2FCampfire-FF8F45)](https://prempoddar.github.io/Campfire/)
+[![Website](https://img.shields.io/badge/Website-prempoddar.is-a.dev%2FCampfire-FF8F45)](https://prempoddar.is-a.dev/Campfire/)
 [![Latest release](https://img.shields.io/github/v/release/PremPoddar/Campfire?label=Download&logo=android&logoColor=white&color=FF8F45)](https://github.com/PremPoddar/Campfire/releases/latest)
 
-**[Website](https://prempoddar.github.io/Campfire/)** · **[Download APK](https://github.com/PremPoddar/Campfire/releases/latest)** · **[F-Droid repo](https://prempoddar.github.io/fdroid/repo?fingerprint=B22CDB8846EA991100C5D8DD2CBB893AF2C51B72406210B94B9F8C9B539E8BF6)** · **[Privacy](https://prempoddar.github.io/Campfire/privacy/)** · **[Report a problem](https://github.com/PremPoddar/Campfire/issues)**
+**[Website](https://prempoddar.is-a.dev/Campfire/)** · **[Download APK](https://github.com/PremPoddar/Campfire/releases/latest)** · **[F-Droid repo](https://prempoddar.is-a.dev/fdroid/repo?fingerprint=B22CDB8846EA991100C5D8DD2CBB893AF2C51B72406210B94B9F8C9B539E8BF6)** · **[Privacy](https://prempoddar.is-a.dev/Campfire/privacy/)** · **[Report a problem](https://github.com/PremPoddar/Campfire/issues)**
 
 </div>
 
@@ -82,7 +82,7 @@ flowchart LR
   can't be used to probe the router or other devices.
 - Uploaded files are never served as web pages or scripts.
 
-Full policy: **[prempoddar.github.io/Campfire/privacy](https://prempoddar.github.io/Campfire/privacy/)**.
+Full policy: **[prempoddar.is-a.dev/Campfire/privacy](https://prempoddar.is-a.dev/Campfire/privacy/)**.
 
 ## 🛠️ Building and testing
 
